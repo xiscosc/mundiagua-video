@@ -8,7 +8,7 @@
 		"binding": "ASSETS",
 		"directory": ".svelte-kit/cloudflare"
 	},
-	"workers_dev": true,
+	"workers_dev": false,
 	"preview_urls": false,
 	// AWS settings and keys are configured on the Worker in Cloudflare (see README);
 	// keep_vars stops deploys from removing them. For `npm run dev`, put them in .dev.vars.
